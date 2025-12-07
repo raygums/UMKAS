@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917998742822",
+    "project_id": "umkas-3a208",
+    "storage_bucket": "umkas-3a208.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917998742822:android:e83419eee306635ef2e5e7",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuodOWlU4qQB9K4dUAEEOrzwFGbr4X31c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
